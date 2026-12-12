@@ -3,12 +3,10 @@
 
 ## Contenidos del repositorio
 * Proyecto_ParteIII_Gimenez.ipynb
-  Jupiter Notebook con el código
-* https://raw.githubusercontent.com/pablillo77/data_science_1/main/diabetes.csv?token=GHSAT0AAAAAACQE62MIG6B5QH4AC6SJPM6CZQDEJOQ
+  Jupyter Notebook con el código
+* diabetes.csv
+  Archivo con los datos utilizados.
 
-  Archivo diabetes.csv con los datos utilizados.
-	
 ## Tecnologías
 * Python 3.x
 * Librerias Pandas, Matplotlib, Seaborn
-
